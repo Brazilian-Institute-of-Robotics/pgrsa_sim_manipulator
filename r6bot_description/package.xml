@@ -2,13 +2,12 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>r6bot_description</name>
-  <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <version>1.0.0</version>
+  <description>Pacote de descrição do manipulador R6bot</description>
   <maintainer email="felipe18mohr@gmail.com">felipe</maintainer>
-  <license>TODO: License declaration</license>
+  <license>Apache-2.0</license>
 
   <exec_depend>joint_state_publisher_gui</exec_depend>
-
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

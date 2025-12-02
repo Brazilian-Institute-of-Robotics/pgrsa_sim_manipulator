@@ -21,7 +21,7 @@ def generate_launch_description():
     )
 
     tf_broadcaster_node = Node(
-        package='r6bot_control',
+        package='r6bot_aruco',
         executable='tf_aruco_broadcaster.py',
         name='tf_aruco_broadcaster',
         output='screen'
